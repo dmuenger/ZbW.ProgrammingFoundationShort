@@ -43,6 +43,7 @@ public partial class StatistikSimulatorForm : Form
       double summe = 0;
       for (int i = 1; i <= 6; i++)
       {
+        // Division als Kommazahl, damit die Nachkommastellen erhalten bleiben.
         double prozent = (double)haeufigkeit[i] / anzahl * 100;
         summe += i * haeufigkeit[i];
         text += $"   {i}      |   {haeufigkeit[i],5}   |  {prozent,5:F1}%" + nl;

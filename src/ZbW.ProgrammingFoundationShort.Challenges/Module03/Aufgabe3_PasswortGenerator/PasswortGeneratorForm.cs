@@ -24,6 +24,7 @@ public partial class PasswortGeneratorForm : Form
         return;
       }
 
+      // Die aktivierten CheckBoxen bestimmen die erlaubten Zeichen.
       string pool = "";
       if (ChkGross.Checked)
       {
@@ -55,6 +56,7 @@ public partial class PasswortGeneratorForm : Form
       // Hinweis: Random ist für Übungen ok, aber nicht kryptografisch sicher.
       // Für echte Passwörter: System.Security.Cryptography.RandomNumberGenerator.
       string passwort = "";
+      // Pro Durchlauf ein Zeichen wählen; Next schliesst die Obergrenze aus.
       for (int i = 0; i < laenge; i++)
       {
         passwort += pool[_random.Next(pool.Length)];

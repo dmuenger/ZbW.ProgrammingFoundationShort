@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Wie in den Kursprojekten: kompatibel mit den bereitgestellten Designer-Dateien. -->
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="Module03\Aufgabe1_Multiplikationstabelle\MultiplikationstabelleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module03\Aufgabe2_ZahlenRatespiel\ZahlenRatespielForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module03\Aufgabe3_PasswortGenerator\PasswortGeneratorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module03\Aufgabe4_StatistikSimulator\StatistikSimulatorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

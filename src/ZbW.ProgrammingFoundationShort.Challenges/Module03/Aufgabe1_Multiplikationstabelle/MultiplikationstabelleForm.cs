@@ -13,6 +13,7 @@ public partial class MultiplikationstabelleForm : Form
 
   private void CmdAnzeigen_Click(object sender, EventArgs e)
   {
+    // Schritt 1: Eingabe prüfen; bei Fehler endet nur dieser Button-Klick.
     if (!int.TryParse(TxtZahl.Text, out int zahl) || zahl < 1 || zahl > 10)
     {
       MessageBox.Show("Bitte eine Zahl zwischen 1 und 10 eingeben.",
@@ -20,6 +21,7 @@ public partial class MultiplikationstabelleForm : Form
       return;
     }
 
+    // Schritt 2: Alte Ergebnisse vor der neuen Tabelle entfernen.
     TxtAusgabe.Clear();
 
     // Vorwärts: 1 nach 10 (immer)

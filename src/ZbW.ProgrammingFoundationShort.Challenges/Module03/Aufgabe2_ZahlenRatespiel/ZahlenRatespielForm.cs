@@ -18,6 +18,7 @@ public partial class ZahlenRatespielForm : Form
 
   private void NeuesSpiel()
   {
+    // Neues Spiel: neue Zufallszahl und alle Anzeigen zurücksetzen.
     _geheimzahl = _random.Next(1, 101);
     _versuche = 0;
     LblHinweis.Text = "Ich denke an eine Zahl von 1 bis 100...";
@@ -37,6 +38,7 @@ public partial class ZahlenRatespielForm : Form
       return;
     }
 
+    // Nur gültige Tipps erhöhen den Versuchszähler.
     _versuche++;
     LblVersuche.Text = $"Versuche: {_versuche}";
 
