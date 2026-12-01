@@ -1,6 +1,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.10.12201.205 stable
+VisualStudioVersion = 18.10.12201.205
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZbW.ProgrammingFoundationShort.Lessons", "ZbW.ProgrammingFoundationShort.Lessons\ZbW.ProgrammingFoundationShort.Lessons.csproj", "{FE1FDFCB-9117-4CDE-9B9A-6FC8F9C81F4D}"
 EndProject
@@ -11,8 +11,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_Solution.Items", "_Solutio
 		.editorconfig = .editorconfig
 		Directory.Build.props = Directory.Build.props
 	EndProjectSection
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZbW.ProgrammingFoundationShort.MeineHausaufgaben", "ZbW.ProgrammingFoundationShort.MeineHausaufgaben\ZbW.ProgrammingFoundationShort.MeineHausaufgaben.csproj", "{241712FF-5D0C-41F2-B80C-51EE87915579}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -28,10 +26,6 @@ Global
 		{024BBDF1-3613-4E50-AA69-E2B697815B45}.Debug|x64.Build.0 = Debug|x64
 		{024BBDF1-3613-4E50-AA69-E2B697815B45}.Release|x64.ActiveCfg = Release|x64
 		{024BBDF1-3613-4E50-AA69-E2B697815B45}.Release|x64.Build.0 = Release|x64
-		{241712FF-5D0C-41F2-B80C-51EE87915579}.Debug|x64.ActiveCfg = Debug|x64
-		{241712FF-5D0C-41F2-B80C-51EE87915579}.Debug|x64.Build.0 = Debug|x64
-		{241712FF-5D0C-41F2-B80C-51EE87915579}.Release|x64.ActiveCfg = Release|x64
-		{241712FF-5D0C-41F2-B80C-51EE87915579}.Release|x64.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

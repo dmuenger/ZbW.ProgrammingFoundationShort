@@ -17,7 +17,12 @@ public class Person
     set
     {
       // TODO: if empty -> throw ArgumentException
-      _name = value;
+      // value ist der neue Wert, zum Beispiel bei person.Name = "Anna".
+      if (string.IsNullOrWhiteSpace(value))
+      {
+        throw new ArgumentException("Name darf nicht leer sein.");
+      }
+      _name = value.Trim();
     }
   }
 
@@ -28,6 +33,10 @@ public class Person
     set
     {
       // TODO: if < 0 || > 120 -> throw ArgumentOutOfRangeException
+      if (value < 0 || value > 120)
+      {
+        throw new ArgumentOutOfRangeException(nameof(value), "Alter muss zwischen 0 und 120 liegen.");
+      }
       _age = value;
     }
   }
@@ -39,11 +48,23 @@ public class Person
     set
     {
       // TODO: if !Contains("@") -> throw ArgumentException
+      // Einfache Prüfung gemäss Aufgabe, keine vollständige E-Mail-Validierung.
+      if (string.IsNullOrWhiteSpace(value) || !value.Contains("@"))
+      {
+        throw new ArgumentException("E-Mail muss ein @-Zeichen enthalten.");
+      }
       _email = value;
     }
   }
 
   // TODO: Konstruktor mit name, age und email ergänzen.
+  public Person(string name, int age, string email)
+  {
+    // Über die Properties zuweisen: So gelten deren Prüfungen schon beim Erstellen.
+    Name = name;
+    Age = age;
+    Email = email;
+  }
 
   public override string ToString()
   {

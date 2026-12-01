@@ -3,7 +3,7 @@ using ZbW.ProgrammingFoundationShort.MeineHausaufgaben.Module03.Aufgabe2_ZahlenR
 using ZbW.ProgrammingFoundationShort.MeineHausaufgaben.Module03.Aufgabe3_PasswortGenerator;
 using ZbW.ProgrammingFoundationShort.MeineHausaufgaben.Module03.Aufgabe4_StatistikSimulator;
 
-namespace ZbW.ProgrammingFoundationShort.MeineHausaufgaben;
+namespace ZbW.ProgrammingFoundationShort.Tests;
 
 internal static class Program
 {
